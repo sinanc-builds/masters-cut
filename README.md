@@ -2,6 +2,8 @@
 
 > A private, offline-first coach for a 7-week cut, built for athletes over 40: train hard, recover smart, keep the muscle.
 
+**[▶ Live demo](https://sinanc-builds.github.io/masters-cut/)** – runs in the browser, installable as an app; all data stays on your device.
+
 ![Masters Cut screens](docs/overview.png)
 
 ## Why
